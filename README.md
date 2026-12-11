@@ -29,6 +29,7 @@
 * [Dataupia Deployment Guide](https://github.com/dhoyle/writing-samples/blob/main/Dataupia_Deployment_Guide_2.2.pdf)
 * Micrion Focused Ion Beam (FIB) System: [Laser Alignment](https://github.com/dhoyle/writing-samples/blob/main/B3_5_laser.pdf)
 * Micrion Focused Ion Beam (FIB) System: [MCP Replacement](https://github.com/dhoyle/writing-samples/blob/main/B5_3_05_mcp.pdf)
+* Micrion Focused Ion Beam (FIB) System: [Service Manual](https://github.com/dhoyle/writing-samples/blob/main/Micrion_FIB_Manual) 
 
 ## Medical Devices
 
